@@ -1,0 +1,109 @@
+/* CONTAINER */
+.content-container {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* TITLE */
+.content-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #0f172a;
+}
+
+/* TOPIC CARD */
+.topic-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb; /* softer border */
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+/* ✅ LIGHT HOVER ONLY (no dark bg) */
+.topic-card:hover {
+  background: #fafafa; /* very light grey */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+/* HEADER */
+.topic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+/* ❌ REMOVE DARK EFFECT COMPLETELY */
+.topic-header:hover {
+  background: transparent;
+}
+
+/* TITLE */
+.topic-title {
+  font-weight: 600;
+  color: #111827; /* strong readable text */
+  font-size: 15px;
+}
+
+/* TOGGLE */
+.toggle {
+  font-size: 18px;
+  color: #6b7280;
+}
+
+/* BODY */
+.topic-body {
+  padding: 0 16px 14px 16px;
+  animation: fadeIn 0.2s ease;
+}
+
+/* CONTENT */
+.topic-content {
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* VERY LIGHT INDENT LINE */
+.topic-card::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: #f3f4f6;
+}
+
+/* 🚨 FORCE REMOVE ANY DARK HOVER FROM ANYWHERE */
+.topic-card:hover,
+.topic-header:hover,
+.topic-card *,
+.topic-header * {
+  background-color: #f1eaea !important;
+  /* background-color: transparent !important; */
+}
+
+/* THEN ADD YOUR LIGHT HOVER */
+.topic-card:hover {
+  background: #fafafa !important;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
