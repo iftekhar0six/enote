@@ -3,7 +3,6 @@
   margin: 0 auto;
 }
 
-/* HERO */
 .hero {
   text-align: center;
   margin-bottom: 50px;
@@ -12,26 +11,13 @@
 .title {
   font-size: 34px;
   font-weight: 700;
-  color: #0f172a;
 }
 
 .subtitle {
   color: #64748b;
-  margin-top: 8px;
 }
 
-/* SECTION */
-.section {
-  margin-bottom: 45px;
-}
-
-.section-title {
-  margin-bottom: 18px;
-  font-size: 20px;
-  font-weight: 600;
-}
-
-/* CARDS */
+/* PART CARDS */
 .cards {
   display: flex;
   gap: 20px;
@@ -43,23 +29,20 @@
   border-radius: 14px;
   background: #e2e8f0;
   text-align: center;
-  transition: all 0.25s ease;
   cursor: pointer;
+  transition: 0.25s;
 }
 
-/* 🔥 Hover effect */
 .card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 
-/* Highlight Part B */
 .highlight {
   background: #0f172a;
   color: white;
 }
 
-/* GRID */
+/* CHAPTER GRID */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -71,36 +54,30 @@
   border-radius: 12px;
   background: #f1f5f9;
   cursor: pointer;
-  transition: all 0.25s ease;
-  font-weight: 500;
+  transition: 0.25s;
 }
 
-/* 🔥 Hover effect */
 .topic-card:hover {
   background: #0f172a;
   color: white;
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 
-/* BUTTON */
-.cta {
-  text-align: center;
-  margin-top: 40px;
-}
-
-.button {
-  padding: 12px 22px;
+/* BACK BUTTON */
+.back-btn {
+  margin-bottom: 15px;
+  padding: 8px 14px;
+  border: none;
   background: #0f172a;
   color: white;
-  border: none;
-  border-radius: 10px;
+  border-radius: 8px;
   cursor: pointer;
-  font-size: 15px;
-  transition: all 0.25s ease;
 }
 
-.button:hover {
-  background: #1e293b;
-  transform: scale(1.05);
+
+.content-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
 }
+
+
+

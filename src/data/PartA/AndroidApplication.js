@@ -1,6 +1,7 @@
 const chapter = {
   id: "chapter-1",
-  title: "Chapter 1: Computer Networks",
+  // title: "Chapter 1: Computer Networks",
+  title: "Computer Networks",
   topics: [
     {
       id: "topic-1",

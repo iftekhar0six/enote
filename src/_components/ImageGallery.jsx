@@ -18,6 +18,7 @@ const getImages = (chapterName) => {
 
 const ImageGallery = ({ chapterName }) => {
   const [selected, setSelected] = useState(null);
+  // const [selected, setSelected] = useState(null);
   const images = getImages(chapterName);
 
   if (!images.length) return null;
@@ -26,7 +27,7 @@ const ImageGallery = ({ chapterName }) => {
     <div className="image-section">
       <h2 className="image-title">📷 Diagrams</h2>
 
-      <div className="image-grid">
+      {/* <div className="image-grid">
         {images.map((img, i) => (
           <img
             key={i}
@@ -36,11 +37,34 @@ const ImageGallery = ({ chapterName }) => {
             onClick={() => setSelected(img)}
           />
         ))}
-      </div>
+      </div> */}
 
-      {selected && (
+      <div className="image-list">
+  {images.map((img, i) => (
+    <img
+      key={i}
+      src={img}
+      alt=""
+      className="image-large"
+      onClick={() => setSelected(i)} // store index, not image
+    />
+  ))}
+</div>
+
+      {/* {selected && (
         <ImageModal image={selected} onClose={() => setSelected(null)} />
-      )}
+      )} */}
+
+
+      {selected !== null && (
+  <ImageModal
+    images={images}
+    currentIndex={selected}
+    onClose={() => setSelected(null)}
+  />
+)}
+
+
     </div>
   );
 };
